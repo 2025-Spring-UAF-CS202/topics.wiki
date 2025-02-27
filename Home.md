@@ -55,5 +55,29 @@
 			* Testing using `swift test`
 
 
-## Sample exam question
+## Sample exam question 1
+
+Explain why the first code is OK but the second is not
+
+```swift
+var foo = 17
+foo += 3
+print(foo)
+```
+
+```swift
+let foo = 17
+foo += 3
+print(foo)
+```
+
+## Sample exam question 2
+
+Does the following code compile? If not, explain why and change the code so that it does compile.
+
+```swift
+let foo = 17
+foo += 3
+print(foo)
+```
 
