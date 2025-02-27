@@ -1,4 +1,5 @@
 
+* let and var
 * Types
 	* Fundamental types (types we can get without any imports)
 		* Bool
@@ -52,3 +53,7 @@
 			* Building using `swift build`
 			* Running using `swift run`
 			* Testing using `swift test`
+
+
+## Sample exam question
+
